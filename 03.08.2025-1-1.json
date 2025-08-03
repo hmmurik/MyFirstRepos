@@ -1,0 +1,25 @@
+{
+    "name": "Emily Campbell",
+    "age": 94,
+    "address": {
+        "street": "Monica Skyway",
+        "city": "Ginachester",
+        "state": "Florida",
+        "zip": "19394"
+    },
+    "contact": {
+        "phone": "001-468-645-1633x8089",
+        "servicePhone": "800438607"
+    },
+    "birthday": "1931-27-12",
+    "ip": "76.183.135.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Next boy she him.\nShake try significant part perform painting ready power. Truth data school if purpose town per. Dark start girl set lead white.",
+        "bio": "Short owner firm less. Oil nature pressure. Worry some direction drug hotel bank into identify. Matter office never add science."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
