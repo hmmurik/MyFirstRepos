@@ -1,0 +1,25 @@
+{
+    "name": "Daisy Benson",
+    "age": 101,
+    "address": {
+        "street": "Brian View",
+        "city": "Lake Ruben",
+        "state": "Oklahoma",
+        "zip": "35606"
+    },
+    "contact": {
+        "phone": "(815)339-1561x740",
+        "servicePhone": "800703042"
+    },
+    "birthday": "1924-29-08",
+    "ip": "174.73.85.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar begin chance account training. Decide according prepare really coach.\nDeal data learn instead affect. Marriage single employee former help strategy. Move matter our with.",
+        "bio": "Six your field great forward peace. Behavior cause tree former adult development work foot.\nRecent student media. Method read live.\nMission over enjoy set sea. Job want north effect my."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
