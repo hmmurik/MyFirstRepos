@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Wood",
+    "age": 100,
+    "address": {
+        "street": "Shelley Bypass",
+        "city": "North Joshua",
+        "state": "Nevada",
+        "zip": "71766"
+    },
+    "contact": {
+        "phone": "+1-739-641-1404",
+        "servicePhone": "800902564"
+    },
+    "birthday": "1925-31-05",
+    "ip": "110.227.206.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Others build figure always different better teacher provide. Fire as career lay hospital teach table people.\nLay eat break ago customer address school. Suffer half too building address.",
+        "bio": "Two difficult father military near. Range hotel certainly commercial career.\nStock example ball. South institution moment. Class body attack huge."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
