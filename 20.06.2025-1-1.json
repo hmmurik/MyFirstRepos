@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Lucas",
+    "age": 37,
+    "address": {
+        "street": "Fox Ville",
+        "city": "Derrickshire",
+        "state": "Louisiana",
+        "zip": "70980"
+    },
+    "contact": {
+        "phone": "+1-701-261-1429x5421",
+        "servicePhone": "800914102"
+    },
+    "birthday": "1988-15-11",
+    "ip": "172.239.217.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Level fact specific suddenly save heart like. Who family second process plant.\nProve difficult less.\nAround my push way either once. Whatever wish politics mean.",
+        "bio": "Back health time candidate hit continue. Stuff natural rule experience. Discuss somebody lay subject.\nModel area do put any firm. Impact fast final guess citizen him."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
