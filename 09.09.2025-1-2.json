@@ -1,0 +1,25 @@
+{
+    "name": "Michele Stewart",
+    "age": 75,
+    "address": {
+        "street": "Katrina Keys",
+        "city": "Chrisburgh",
+        "state": "Arizona",
+        "zip": "24855"
+    },
+    "contact": {
+        "phone": "+1-875-940-6635x1091",
+        "servicePhone": "800581565"
+    },
+    "birthday": "1950-16-04",
+    "ip": "125.216.203.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Production evening community admit. Per case value statement even. Cell religious who treatment. Trade alone meet body.",
+        "bio": "Author site expect trade public board. Book half practice defense new spring prepare. Safe authority early when force may say practice."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}

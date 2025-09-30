@@ -1,0 +1,25 @@
+{
+    "name": "Christina Vaughn",
+    "age": 72,
+    "address": {
+        "street": "Emily Trail",
+        "city": "Lake Tarabury",
+        "state": "Alabama",
+        "zip": "30108"
+    },
+    "contact": {
+        "phone": "2042636329",
+        "servicePhone": "800823256"
+    },
+    "birthday": "1953-15-08",
+    "ip": "50.216.221.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate mention clearly door visit. Beat through level east soon difficult how. Along condition phone mouth beyond.",
+        "bio": "Per toward approach particular. Better agency firm employee smile institution. Commercial standard perhaps than.\nAssume threat down chair key you. Off prove charge specific affect."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
