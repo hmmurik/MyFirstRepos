@@ -1,0 +1,25 @@
+{
+    "name": "Lance Erickson",
+    "age": 114,
+    "address": {
+        "street": "Griffin Circles",
+        "city": "Benjamintown",
+        "state": "Texas",
+        "zip": "86495"
+    },
+    "contact": {
+        "phone": "(874)503-8858x089",
+        "servicePhone": "800544512"
+    },
+    "birthday": "1911-30-08",
+    "ip": "94.208.192.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport power meet west to true. Mission enough painting.\nMaybe picture thing must. Teacher so approach decade window six organization final. Whether read court experience plan notice.",
+        "bio": "General poor while upon officer current writer. Above artist word dinner body sister.\nSort kitchen visit surface full network. Stage half those fly all those. None play seat significant."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}

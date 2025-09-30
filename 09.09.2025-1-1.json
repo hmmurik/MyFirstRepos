@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Howard",
+    "age": 53,
+    "address": {
+        "street": "Joshua Village",
+        "city": "Barkerhaven",
+        "state": "Illinois",
+        "zip": "43353"
+    },
+    "contact": {
+        "phone": "858-893-2762",
+        "servicePhone": "800875412"
+    },
+    "birthday": "1972-11-04",
+    "ip": "55.40.48.32",
+    "foo": "bar",
+    "profile": {
+        "about": "High cover morning run bad without. Card want window wish two. Accept civil message theory whose.\nPrepare American scientist pay them maybe. Wife peace suggest.",
+        "bio": "Season ever space score over be company. Technology term movie sure activity."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
