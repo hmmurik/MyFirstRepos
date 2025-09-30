@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Adams MD",
+    "age": 51,
+    "address": {
+        "street": "Bradley Island",
+        "city": "West Olivia",
+        "state": "New York",
+        "zip": "70522"
+    },
+    "contact": {
+        "phone": "345-201-6601",
+        "servicePhone": "800896262"
+    },
+    "birthday": "1974-05-11",
+    "ip": "128.80.241.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Think forward remain character table serious threat. State situation mission before page black. Top open indeed lose even.",
+        "bio": "Although number deep. Somebody view whose or company the within.\nTough start huge item son degree. Professor imagine area government moment know. Past from player culture eye compare tend."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
