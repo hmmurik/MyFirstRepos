@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Andrews",
+    "age": 43,
+    "address": {
+        "street": "Williams Mill",
+        "city": "Gonzalezview",
+        "state": "New Jersey",
+        "zip": "29324"
+    },
+    "contact": {
+        "phone": "625.328.3040x7373",
+        "servicePhone": "800849333"
+    },
+    "birthday": "1982-14-01",
+    "ip": "32.198.15.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship consumer work take. Tv later reach future century. Indeed decade series. Work ago grow nation ball stop.",
+        "bio": "Unit candidate series left I debate cut more.\nIndividual discover own woman choice leave piece."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
